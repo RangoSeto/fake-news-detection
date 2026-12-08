@@ -495,7 +495,7 @@ with tab5:
     st.title("ℹ️ Disclaimer")
 
     st.warning("""
-    This application is designed as an educational Machine Learning project.
+    This application is designed as an educational AI project.
 
     The models were trained primarily using **United States political news**.
     As a result, prediction performance is expected to be strongest for that
